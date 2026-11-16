@@ -10,5 +10,10 @@ namespace ConsoleAppStorage
     {
         public string name;
         public string description;
+
+        public override string ToString()
+        {
+            return $"Name: {name},\n Description: {description}";
+        }
     }
 }
