@@ -11,7 +11,7 @@ namespace ConsoleAppBookSystem
             int len;
 
         l1:
-            Console.WriteLine("kitab sayi: ");
+            Console.Write("kitab sayi: ");
 
             if (!int.TryParse(Console.ReadLine(), out len) || len <= 0)
             {
@@ -109,7 +109,7 @@ namespace ConsoleAppBookSystem
 
         static string ReadString(string text, bool allowEmpty)
         {
-        l1: Console.WriteLine(text);
+        l1: Console.Write(text);
             string name = Console.ReadLine();
 
             if (!allowEmpty && string.IsNullOrWhiteSpace(name))
