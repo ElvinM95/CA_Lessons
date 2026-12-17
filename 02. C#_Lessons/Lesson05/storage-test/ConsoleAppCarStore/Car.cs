@@ -10,10 +10,11 @@ namespace ConsoleAppCarStore
     {
         public string model;
         public string marka;
+        public int year;
 
         public override string ToString()
         {
-            return $"{marka} {model}";
+            return $"{marka} {model} {year}";
         }
     }
 }
