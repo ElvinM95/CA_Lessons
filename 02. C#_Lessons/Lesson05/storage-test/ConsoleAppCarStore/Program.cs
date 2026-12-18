@@ -19,14 +19,8 @@
             for (int i = 0; i < cars.Length; i++)
             {
                 Car car = new Car();
-            l3:
-                Console.Write($"{i + 1}. marka: ");
-                car.marka = Console.ReadLine();
 
-                if (string.IsNullOrWhiteSpace(car.marka))
-                {
-                    goto l3;
-                }
+                car.marka = Helper.ReadMarka();
 
                 Console.Write($"{i + 1}. model: ");
                 car.model = Console.ReadLine();
